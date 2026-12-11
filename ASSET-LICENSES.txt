@@ -1,0 +1,5 @@
+# License notices — American Hero
+
+The greybox uses only original Godot primitives and temporary tones generated
+by Game Factory's existing sound generator (CC0). No third-party art or
+production animation is selected. Shared code retains the repository license.
