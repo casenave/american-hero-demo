@@ -1,5 +1,48 @@
 # License notices — American Hero
 
-The greybox uses only original Godot primitives and temporary tones generated
-by Game Factory's existing sound generator (CC0). No third-party art or
-production animation is selected. Shared code retains the repository license.
+Shared code retains the repository license. Original Godot primitives
+and temporary tones remain in use. The generated tones are CC0.
+
+## Poly Haven pilot textures
+
+[Poly Haven](https://polyhaven.com/license) • CC0-1.0.
+The pilot uses 1K color and OpenGL normal JPEGs from:
+
+- [Castle Wall](https://polyhaven.com/a/castle_wall_varriation)
+- [Cobblestone Floor 05](https://polyhaven.com/a/cobblestone_floor_05)
+- [Green Metal Rust](https://polyhaven.com/a/green_metal_rust)
+- [Brown Planks 03](https://polyhaven.com/a/brown_planks_03)
+
+The importer verifies SHA-256 against the shared registry. Source files
+are unmodified. Godot applies mipmaps, GPU compression, triplanar
+projection, tint and roughness. See assets/provenance for per-file records.
+
+## Original castle decoration
+
+The old-glass streak overlay in `art/glass/` is an original SVG
+generated for this game and contributed under CC0-1.0.
+
+The six JPEG paintings in `art/paintings/` are original medieval-style
+images generated for American Hero with ChatGPT image generation and
+supplied by the maintainer (source revision `9eefad35559ff03a4ab65d6af3c0b29d851e3037`).
+They replace the two stylized SVG landscapes. No third-party source imagery
+was supplied. The checked-in JPEGs are used unchanged and distributed with
+the game under the repository license. The frames, chandeliers and torches
+use authored native meshes and the existing pilot materials.
+
+## Maintainer-supplied ambience
+
+[Loopable Dungeon Ambience](https://opengameart.org/content/loopable-dungeon-ambience)
+by JaggedStone (OpenGameArt, October 17, 2014) — CC0-1.0.
+The maintainer identifies `art/audio/ambience.ogg` as the supplied copy of
+`dungeon_ambient_1.ogg`. The source page confirms the CC0 license, which
+permits commercial use and redistribution. Existing combat and interaction
+cues retain their previous licenses and behavior.
+
+## Licensed music
+
+[Lost in a bad place (horror ambience loop)](https://opengameart.org/content/lost-in-a-bad-place-horror-ambience-loop)
+by congusbongus — CC0-1.0. Original Ogg Vorbis source; imported through the
+asset registry. The source page declares a seamless dark string loop.
+Checksum/provenance are recorded by the first verified import; no fabricated
+checksum or listening result is supplied.
