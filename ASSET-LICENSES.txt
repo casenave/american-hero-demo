@@ -46,3 +46,31 @@ by congusbongus — CC0-1.0. Original Ogg Vorbis source; imported through the
 asset registry. The source page declares a seamless dark string loop.
 Checksum/provenance are recorded by the first verified import; no fabricated
 checksum or listening result is supplied.
+
+## Sky3D shared pack
+
+[Sky3D v2.1.0](https://github.com/TokisanGames/Sky3D/releases/tag/v2.1.0)
+by Cory Petkovsek / Tokisan Games, J. Cuellar and contributors is MIT licensed.
+The MIT notice and shader notices ship in `addons/game_factory/assets/sky3d/`.
+MoonMap.png by GPoSM is MIT licensed. Milkyway.jpg and the modified StarField.jpg
+are [The Milky Way panorama](https://www.eso.org/public/images/eso0932a/)
+by ESO/S. Brunier, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
+used in original and modified forms. See the bundled `ThirdParty.md` and notices.
+Archive and file SHA-256 provenance is recorded in the shared pack.
+
+## Quaternius Fantasy Props MegaKit — Standard
+
+[Quaternius](https://quaternius.com/packs/fantasypropsmegakit) — CC0-1.0.
+The full canonical pack retains original glTF geometry and BIN buffers and
+shared atlases reduced proportionally to 1024 px. The selected castle pack
+contains only the authored scene dependencies. Exact source archive and
+optimized file hashes are recorded in the bundled provenance.json and shared
+catalog; see the original LICENSE.txt. No FBX or OBJ copies are shipped.
+
+## Medieval armor displays
+
+Quaternius [Animated Knight](https://quaternius.com/packs/knightcharacter.html)
+source meshes are CC0-1.0. Asset Factory adds original display geometry and
+ImageGen color art with derived PBR maps. The upstream dedication applies to
+the source meshes only. See the bundled medieval_armor/NOTICE.txt and
+provenance.json for source and conversion details.
