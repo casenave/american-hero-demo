@@ -47,6 +47,15 @@ asset registry. The source page declares a seamless dark string loop.
 Checksum/provenance are recorded by the first verified import; no fabricated
 checksum or listening result is supplied.
 
+- [Creepy Ambient Loop](https://opengameart.org/content/creepy-ambient-loop) — epb9000, CC0-1.0; `music/ah-score-underground.ogg`.
+- [Cynic Battle Loop](https://opengameart.org/content/cynic-battle-loop) — Ferk / Alex Smith (cynicmusic), CC0-1.0; `music/ah-score-soldier.ogg`.
+- [The Final Battle](https://opengameart.org/content/the-final-battle) — skrjablin, CC0-1.0; `music/ah-score-mutant.ogg`.
+- [Remembrance Loop](https://opengameart.org/content/remembrance-loop) — beardalaxy, CC0-1.0; `music/ah-score-memory.ogg`.
+
+The four additional official Ogg downloads are verified and recorded by the first
+successful asset import, as for the original guard score. No listening validation
+or precomputed checksum is claimed.
+
 ## Sky3D shared pack
 
 [Sky3D v2.1.0](https://github.com/TokisanGames/Sky3D/releases/tag/v2.1.0)
@@ -74,3 +83,132 @@ source meshes are CC0-1.0. Asset Factory adds original display geometry and
 ImageGen color art with derived PBR maps. The upstream dedication applies to
 the source meshes only. See the bundled medieval_armor/NOTICE.txt and
 provenance.json for source and conversion details.
+
+## Quaternius Universal Base Characters and UAL2 technical preview
+
+[Universal Base Characters (Standard)](https://quaternius.com/packs/universalbasecharacters.html)
+and [Universal Animation Library 2 (Standard)](https://quaternius.com/packs/universalanimationlibrary2.html)
+by Quaternius, CC0-1.0. The supplied archives' licenses and exact SHA-256
+records are retained in the shared character_preview pack. The prepared
+male glTF fixes two invalid texture URI references. Local garment-mask,
+shader, material palettes and attached gear are original game adaptations;
+shared meshes and clips remain unchanged. The medieval helmet reuses the
+existing licensed medieval armor pack described above.
+
+## Quaternius Universal Animation Library 1
+
+CC0-1.0, existing `quaternius_ual` shared pack. Original GLB and license
+are unchanged; see `addons/game_factory/assets/quaternius/provenance.json`.
+
+## Asset Factory enemy models
+
+The maintainer selected the adapted CC0 Panzergrenadier (Britdawgmasterfunk,
+[BlendSwap](https://blendswap.com/blend/31342)), Horror Game Monster
+(City Building Game Art / HorrorGameMaker.com,
+[OpenGameArt](https://opengameart.org/content/3d-horror-game-monster)) and
+Pok (Teh_Bucket, [OpenGameArt](https://opengameart.org/content/pok), with
+CC0 stone textures by João Paulo). The exact source and recipe hashes,
+selected GLB inventories and license declarations are retained in the
+asset_factory_enemies pack. Original UV textures and source skeletons
+are retained; geometry and roughness have been adapted in Asset Factory.
+No Blender files, source archives or review images ship with the game.
+
+## Recorded gameplay effects (CC0)
+
+- Kenney [Impact Sounds](https://kenney.nl/assets/impact-sounds),
+  [Interface Sounds](https://kenney.nl/assets/interface-sounds) and
+  [RPG Audio](https://kenney.nl/assets/rpg-audio): material impacts, steps,
+  pickup and object handling foley. Existing Terrible Movers entries are reused.
+- HaelDB [Male Grunt/Yelling sounds](https://opengameart.org/content/male-gruntyelling-sounds):
+  Quantum Life's three prepared human vocal reactions, under the offered CC0 option.
+- Still North Media [The Free Firearm Sound Library](https://opengameart.org/content/the-free-firearm-sound-library):
+  eight short prepared shots from the pinned TECTICA mirror, whose credits and
+  build_sfx.py identify the CC0 source and processing.
+- SpringySpringo [Gun reload sounds](https://opengameart.org/content/gun-reload-sounds):
+  three mechanical excerpts prepared by TECTICA and the original pump recording
+  preserved by ai-safety-doom. The original source page identifies SpringySpringo
+  as author (TECTICA's credits mistakenly name a commenter).
+- rubberduck [80 CC0 creature SFX](https://opengameart.org/content/80-cc0-creature-sfx)
+  and Ogrebane [Monster Sound Effects 2](https://opengameart.org/content/monster-sound-effects-2):
+  six prepared nonverbal creature recordings identified in Citadel's credits.
+
+The registry pins each selected file to an immutable mirror revision and SHA-256.
+The existing importer installs only manifest-selected assets, sharing its cache
+between games and writing per-game provenance. Original archives, mirror code
+and unrelated sounds are not imported. Prepared sound files have been acquired
+for checksum verification but not auditioned in the game yet.
+
+### Second recorded-effects pass
+
+Additional HaelDB yells from the same CC0 source (Citadel and ai-safety-doom
+prepared copies; the latter's legacy filename `doom-baron-death.wav` is
+specifically the CC0 HaelDB take 3yell9, not the copyrighted Doom original).
+Additional rubberduck growls and Ogrebane death vocals come from the same
+Citadel revision, plus bevibeldesign's [Dragon Death](https://freesound.org/s/366096/)
+(CC0) for heavy creatures. Kenney RPG Audio supplies door, lever, drawer,
+paper and handling sounds; Kenney Impact Sounds supplies a second flesh hit.
+All files are individually pinned by SHA-256; no copyrighted Doom sounds
+or mirror executable code are imported.
+
+### Physical prop sound correction
+
+Two heavy wood contact takes from Kenney Impact Sounds are pinned in the
+registry. The cabinet drag uses PostProdDog's CC0
+[Dragging a Cinderblock Across Concrete](https://freesound.org/people/PostProdDog/sounds/578488/)
+public Ogg preview, with the existing Terrible Movers CC0 Wooden Chair Move
+as a lower-pitched fallback. The preview digest is recorded by the first
+verified import; it was not accessible for byte verification from the agent.
+
+Six additional Kenney Impact Sounds (CC0) hand-contact takes: two heavy
+punch, two medium metal, and two medium wood clips, all SHA-256 pinned.
+They are independent of the existing bullet and crate impact recordings.
+
+
+### Soldier weapon and heavy cabinet correction
+
+Soldiers reuse the existing licensed slot-0 pistol preview, with no new
+mesh dependency. For the cabinet, rsellick's [kettlebell concrete drag
+metal rock stone earth](https://freesound.org/people/rsellick/sounds/545562/)
+is an actual heavy metal object dragged over concrete (CC0). The public
+Ogg preview URL is derived from the author's public sound and avatar IDs;
+its bytes must be verified by the importer. AntumDeluge's [Scrapes](https://opengameart.org/content/scrapes)
+provides the short CC0 mineral friction layer: the pinned Stendhal
+`scrape-2.ogg` exactly matches the author's archive size and CRC32,
+and its SHA-256 is independently verified.
+
+
+### Wood impacts, grille and explosions
+
+Four replacement CC0 explosion effects supply the barrel sounds: JuveriSetila
+([Medium Explosion](https://freesound.org/s/514133/)), bevibeldesign
+([small explosion](https://freesound.org/s/315826/)), V-ktor
+([large explosion 1](https://freesound.org/s/482993/)), and claywh
+([explosion](https://freesound.org/s/811927/)). The first three prepared Ogg
+files are pinned to rapx and mapped by its artsrc/audio/sfx/SOURCE.md;
+the layered WAV is pinned to fracture-core and mapped by its
+assets-src/audio/cc0/SOURCES.md. All four SHA-256 digests are computed from
+the retrieved binary files. The earlier Kenney Sci-Fi explosion effects
+are no longer selected or registered. The grille uses [Iron Door](https://opengameart.org/content/iron-door)
+(CC0, themightyglider, derived from forseti1121's recording) and a prepared
+[Chain winch sounds](https://opengameart.org/content/chain-winch-sounds)
+take by bart (CC0). Both grille files were fetched as binary from pinned
+mirrors and their SHA-256 digests verified; the chain's prepared-source
+mapping is documented in the mirror's audio manifest and inventory.
+
+### Pickup presentation
+
+CC0 Flat Ammunition ([Pichuliru](https://pichuliru.itch.io/cc0-flat-ammunition))
+and Tactical First Aid Kit PSX ([Codyanka](https://codyanka.itch.io/tfak)) are
+CC0-1.0. The maintainer-supplied archives and selected original files are pinned
+by SHA-256 in tools/install_ah_pickup_assets.py. Only four ammunition packs,
+the first-aid box and its 128 px atlas are selected. The silver Royal helmet
+reuses the existing medieval_armor pack. No gameplay values are changed.
+
+### Interactable prop models
+
+Pixor / Frakassets Paper Stack (132 triangles), Quaternius Key (672), tevy
+Explosive Barrel LOD2 (760), Control Button Panel LOD1 (2,546) and Wall Lever
+LOD2 (1,065) are CC0-1.0. Original source checksums and pages are pinned in
+`tools/install_ah_interaction_assets.py`; the tevy geometry is decoded and
+dequantized for Godot while retaining source textures and pivots. The existing
+four CC0 barrel explosion cues are reused without new audio downloads.
