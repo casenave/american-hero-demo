@@ -212,3 +212,10 @@ LOD2 (1,065) are CC0-1.0. Original source checksums and pages are pinned in
 `tools/install_ah_interaction_assets.py`; the tevy geometry is decoded and
 dequantized for Godot while retaining source textures and pivots. The existing
 four CC0 barrel explosion cues are reused without new audio downloads.
+
+## LimboAI runtime extension
+
+[LimboAI v1.8.1](https://github.com/limbonaut/limboai/releases/tag/v1.8.1),
+MIT. The official GDExtension package is pinned by SHA-256 in
+`factory/limboai.py`; the upstream license and logo notice are retained in
+`addons/limboai/` and included in distributed exports. The game-specific enemy behavior tree uses the installed extension.
